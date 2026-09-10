@@ -35,12 +35,19 @@ return text
 .replace(/\\SS\b|\{\\SS\}/g, 'ẞ')        
 .replace(/\\ss\b|\{\\ss\}/g, 'ß')        
 
-// Vowels with Acutes (í, á, é, ó, ú)
+// Vowels with Acutes (lowercase í, á, é, ó, ú)
 .replace(/\{\\'i\}/g, 'í').replace(/\\\'\{i\}/g, 'í').replace(/\\\'i/g, 'í')
 .replace(/\{\\'a\}/g, 'á').replace(/\\\'\{a\}/g, 'á').replace(/\\\'a/g, 'á')
 .replace(/\{\\'e\}/g, 'é').replace(/\\\'\{e\}/g, 'é').replace(/\\\'e/g, 'é')
 .replace(/\{\\'o\}/g, 'ó').replace(/\\\'\{o\}/g, 'ó').replace(/\\\'o/g, 'ó')
 .replace(/\{\\'u\}/g, 'ú').replace(/\\\'\{u\}/g, 'ú').replace(/\\\'u/g, 'ú')
+
+// Vowels with Acutes (uppercase Í, Á, É, Ó, Ú)
+.replace(/\{\\'I\}/g, 'Í').replace(/\\\'\{I\}/g, 'Í').replace(/\\\'I/g, 'Í')
+.replace(/\{\\'A\}/g, 'Á').replace(/\\\'\{A\}/g, 'Á').replace(/\\\'A/g, 'Á')
+.replace(/\{\\'E\}/g, 'É').replace(/\\\'\{E\}/g, 'É').replace(/\\\'E/g, 'É')
+.replace(/\{\\'O\}/g, 'Ó').replace(/\\\'\{O\}/g, 'Ó').replace(/\\\'O/g, 'Ó')
+.replace(/\{\\'U\}/g, 'Ú').replace(/\\\'\{U\}/g, 'Ú').replace(/\\\'U/g, 'Ú')
 
 // Vowels with Umlauts / Diaeresis (ï, ä, ë, ö, ü)
 .replace(/\{\\"i\}/g, 'ï').replace(/\\\"\{i\}/g, 'ï').replace(/\\\"i/g, 'ï')
